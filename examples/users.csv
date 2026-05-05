@@ -1,0 +1,11 @@
+email,name,country
+alice@example.com,Alice Johnson,PL
+  BOB@EXAMPLE.COM  ,Bob Smith,DE
+charlie@example.com,,FR
+not-an-email,Diana,US
+,Edward,PL
+eve@example.com,Eve Davis,XX
+frank@example.com,   ,DE
+   george@example.com   ,George,FR
+hannah@@example.com,Hannah,US
+ivan@example.co.uk,Ivan Petrov,PL
